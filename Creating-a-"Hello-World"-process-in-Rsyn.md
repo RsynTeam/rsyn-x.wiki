@@ -6,7 +6,7 @@ Here we present the steps to create a simple "Hello world!" using Rsyn:
 $ cd <Rsyn-x-Path>/x/src/x/opto/example
 ```
 
-2. The second step is to create a module and implement the interface Process. The snippet below how to implement a process that prints the message "Hello World!" 
+2. The second step is to create a module and implement the interface Process. The snippet below shows how to implement a process that prints the message "Hello World!" 
 
 ```
 $ gedit HelloWorld.cpp

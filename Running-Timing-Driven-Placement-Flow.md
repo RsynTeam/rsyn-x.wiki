@@ -1,5 +1,7 @@
 ### Running Incremental Timing-driven Placement flow at Rsyn
 
+TDP flow algorithms and techniques details are better discussed at paper [Drive Strength Aware Cell Movement Techniques for Timing Driven Placement](https://doi.org/10.1145/2872334.2872359).
+
 #### Downloading rsyn and example circuit
 
 ```sh

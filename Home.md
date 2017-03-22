@@ -1,4 +1,4 @@
-**Welcome to the rsyn-x wiki!**
+# **Welcome to the Rsyn-x wiki!**
 
 
 ## Contents

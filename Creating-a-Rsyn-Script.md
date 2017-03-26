@@ -20,7 +20,8 @@ open "iccad2015" {
 # Running a process called "ufrgs.ISPD16Flow"
 run "ufrgs.ISPD16Flow" {}
 
-# Rsyn instructions may be run via script or at command box in the Graphics User Interface
+# Rsyn instructions may be run via script or at command box in 
+# the Graphics User Interface
 ```
 
 > Please visit [[Creating a "Hello-World" process in Rsyn|Creating-a-"Hello-World"-process-in-Rsyn]] for more details how to create a Rsyn process

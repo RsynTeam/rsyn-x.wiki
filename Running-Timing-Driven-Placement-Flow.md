@@ -13,13 +13,13 @@ TDP flow algorithms and techniques details are better discussed at paper [Drive 
 ```
 
 #### Running in command-line mode:
-     ```sh
+```sh
       $ ./rsyn-cmd -script superblue18-long.rsyn  
-      ```
+```
 #### Running with GUI enabled
-      ```sh
+```sh
       $ ./rsyn-gui -gui iccad
-      ```
+```
  - File -> Run Script (or ctrl+r)
- - Go to the rsyn-example directory
- - Open superblue-18.rsyn script
+ - Go to the *rsyn-example* directory
+ - Open *superblue-18.rsyn* script

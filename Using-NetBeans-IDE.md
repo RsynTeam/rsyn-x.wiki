@@ -2,7 +2,7 @@ You may use an IDE to develop using Rsyn.
 In this tutorial, we explain how to open and run Rsyn in NetBeans IDE, which is the one currently supported by Rsyn framework.
 
 1. Download and install NetBeans (https://netbeans.org/).
-2. Clone Rsyn project and install dependencies (https://github.com/rsyn/rsyn-x/wiki/Getting-Started)
+2. Clone Rsyn framework and install dependencies (https://github.com/rsyn/rsyn-x/wiki/Getting-Started)
 3. Open Rsyn in NetBeans.
 
 ![](https://raw.githubusercontent.com/rsyn/rsyn/master/doc/tutorial/netbeans/netbeans-1.png)

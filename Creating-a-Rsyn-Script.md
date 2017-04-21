@@ -24,4 +24,4 @@ run "ufrgs.ISPD16Flow" {}
 # the Graphics User Interface
 ```
 
-> Please visit [[Creating a "Hello-World" process in Rsyn|Creating-a-"Hello-World"-process-in-Rsyn]] for more details how to create a Rsyn process
+> Please visit [[Creating a "Hello-World" Process in Rsyn|Creating-a-"Hello-World"-process-in-Rsyn]] for more details how to create a Rsyn process

@@ -16,7 +16,7 @@ $ gedit HelloWorld.cpp
 #ifndef HELLOWORLD_H
 #define HELLOWORLD_H
 
-#include "rsyn/engine/Engine.h"
+#include "rsyn/session/Session.h"
 
 class HelloWorld : public Rsyn::Process {
 
@@ -24,7 +24,7 @@ public:
 
     HelloWorld() {};
 private:
-    bool run(Rsyn::Engine engine, const Rsyn::Json& params) override {
+    bool run(const Rsyn::Json& params) override {
 		std::cout << "Hello World!\n"; // English
 		std::cout << "Olá mundo!\n"; // Portuguese
 		std::cout << "Haro doumo!\n"; // Japanese

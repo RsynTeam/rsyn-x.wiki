@@ -4,7 +4,7 @@ Rsyn was tested in Ubuntu 16.04.2 LST and compiled with g++ 5.4.0.
 ```sh
 
 $ git clone https://github.com/rsyn/rsyn-x.git
-$ cd rsyn-x/private
+$ cd rsyn-x
 $ mkdir build 
 $ cd build
 $ cmake ..

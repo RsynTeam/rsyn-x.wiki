@@ -1,9 +1,13 @@
 You may use an IDE to develop using Rsyn.
 In this tutorial, we explain how to open and run Rsyn in NetBeans IDE, which is the one currently supported by Rsyn framework.
 
-1. Download and install NetBeans (https://netbeans.org/).
-2. Clone Rsyn framework and install dependencies (https://github.com/rsyn/rsyn-x/wiki/Getting-Started)
-3. Open Rsyn in NetBeans.
+## 1. Download and Install NetBeans 
+Go to https://netbeans.org/.
+
+## 2. Download and Setup Rsyn 
+See https://github.com/rsyn/rsyn-x/wiki/Getting-Started.
+
+## 3. Open NetBeans Project
 
 ![](https://github.com/rsyn/rsyn-x/blob/master/rsyn/doc/tutorial/netbeans/netbeans-1.png)
 
@@ -11,21 +15,27 @@ Then select the Rsyn's NetBeans project folder at **rsyn-x/x/ide/netbeans**.
 
 ![](https://github.com/rsyn/rsyn-x/blob/master/rsyn/doc/tutorial/netbeans/netbeans-2.png)
 
-4. Go to **Project Properties**, then **Run** and set the **Run Directory** and select **Build First** as below. 
+## 4. Configure NetBeans Project
+Go to **Project Properties**, then **Run** and set the **Run Directory** and select **Build First** as below. 
 
 ![](https://github.com/rsyn/rsyn-x/blob/master/rsyn/doc/tutorial/netbeans/netbeans-4.png)
 
-4. Compile and run Rsyn by clicking in the play button as shown in the image below.
+## 5. Compile and Run Rsyn
+
+Click in the play button as shown in the image below.
 
 ![](https://github.com/rsyn/rsyn-x/blob/master/rsyn/doc/tutorial/netbeans/netbeans-3.png)
 
-After a while, this should open the Rsyn graphics-user interface (GUI).
+After a while, Rsynś main window should pop up.
 
 ![](https://github.com/rsyn/rsyn-x/blob/master/rsyn/doc/tutorial/netbeans/netbeans-5.png)
 
-5. Run a Rsyn script by pressing **Ctrl+R**. 
+## 6. Open a Benchmark
 
-In this case, let's open a demo benchmark that comes together with Rsyn repository: /rsyn/x/demo/simple/simple.rsyn.
+Press **Ctrl+R** to run an Rsyn script.
+
+For this tutorial, let's open a demo benchmark that comes together with Rsyn repository: 
+**/rsyn-x/x/demo/simple/simple.rsyn**
 
 ![](https://github.com/rsyn/rsyn-x/blob/master/rsyn/doc/tutorial/netbeans/netbeans-6.png)
 

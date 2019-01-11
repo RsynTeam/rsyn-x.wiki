@@ -11,7 +11,7 @@ $ cmake ..
 $ make
  
 ```
-[Bash script to install Rsyn dependencies](https://github.com/rsyn/rsyn-x/blob/master/rsyn/script/install-libs.sh)
+[Bash script to install Rsyn dependencies](https://github.com/RsynTeam/rsyn-x/blob/master/rsyn/script/install-dependencies.sh)
 
 #### Opening a design in Rsyn Graphics User Interface:
  * File -> Run Script (Ctrl+R)

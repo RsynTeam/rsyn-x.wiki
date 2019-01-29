@@ -28,6 +28,8 @@ private:
 		std::cout << "Hello World!\n"; // English
 		std::cout << "Olá mundo!\n"; // Portuguese
 		std::cout << "Haro doumo!\n"; // Japanese
+		
+		return true;
 	};
 };
 
@@ -43,11 +45,12 @@ private:
 
 // Registration
 namespace Rsyn {
-void Engine::registerProcesses() {
+static Startup registerProcesses([]{
+        Rsyn::Session session;
 	// ... 
 
 	// Your code goes here...
-	registerProcess<HelloWorld>("custom.HelloWorld");
+	session.registerProcess<HelloWorld>("custom.HelloWorld");
 
 	// ...
 } // end method
@@ -57,6 +60,7 @@ void Engine::registerProcesses() {
 4. Recompile the code:
 
 ```
+$ cmake <path>
 $ make clean
 $ make all
 ```

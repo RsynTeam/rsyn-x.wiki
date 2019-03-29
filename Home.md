@@ -5,3 +5,4 @@
 
 - [[Getting Started|Getting-Started]]
 - [[Tutorials|Tutorials]]
+- [[Documentation|Documentation]]
